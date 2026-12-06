@@ -1,9 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Daily Wisdom</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Wisdom - Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Quote Generator</h1>
+
+    <div class="container">
+
+        <h1>✨ Daily Wisdom</h1>
+        <p class="subtitle">Get inspired with a new quote every day!</p>
+
+        <div class="quote-box">
+            <p id="quote">Click the button to generate a quote.</p>
+            <h3 id="author"></h3>
+        </div>
+
+        <button onclick="generateQuote()">New Quote</button>
+
+        <h2>📖 Quote History</h2>
+
+        <button onclick="loadHistory()">View History</button>
+        <button onclick="deleteHistory()">Clear History</button>
+
+        <div id="history"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
